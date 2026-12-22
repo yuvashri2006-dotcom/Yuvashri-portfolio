@@ -1,0 +1,174 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7ff;
+  color: #202b45;
+  line-height: 1.7;
+}
+
+header {
+  background: #ffffff;
+  padding: 18px 5%;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px #00000010;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #3158bd;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: #202b45;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.nav-links a:hover {
+  color: #3158bd;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #e7edff, #f8f5ff);
+}
+
+.tag {
+  color: #3158bd;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: #3158bd;
+}
+
+.hero h2 {
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #3158bd;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+section:not(.hero) {
+  padding: 55px 8%;
+}
+
+.section-title {
+  text-align: center;
+  color: #3158bd;
+  margin-bottom: 25px;
+  font-size: 27px;
+}
+
+.card, .project-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 20px #243b7510;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 15px;
+}
+
+.skill {
+  background: white;
+  padding: 20px 10px;
+  text-align: center;
+  border-radius: 12px;
+  color: #3158bd;
+  font-weight: bold;
+  box-shadow: 0 4px 15px #243b7510;
+}
+
+.project-card h3 {
+  color: #3158bd;
+  margin-bottom: 10px;
+}
+
+.card a {
+  color: #3158bd;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  background: #202b45;
+  color: white;
+  font-size: 13px;
+}
+
+a:focus-visible {
+  outline: 3px solid #e2a83c;
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    padding: 75px 15px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  section:not(.hero) {
+    padding: 40px 6%;
+  }
+}
